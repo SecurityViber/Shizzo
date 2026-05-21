@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kubernetes Engineer"
+  short_description: "Kubernetes deployment and operations guidance"
+  default_prompt: "Use $kubernetes-engineer to design the Kubernetes manifests and operational guidance for this workload."

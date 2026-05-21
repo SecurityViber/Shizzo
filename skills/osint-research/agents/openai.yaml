@@ -1,0 +1,4 @@
+interface:
+  display_name: "OSINT Research"
+  short_description: "Open-source intelligence research workflows"
+  default_prompt: "Use $osint-research to investigate this topic from public sources with careful source grading."
